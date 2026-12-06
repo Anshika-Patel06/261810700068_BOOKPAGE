@@ -1,0 +1,73 @@
+
+body {
+    background-color: beige;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 20px;
+}
+
+#site-header {
+    background-color: rgb(120, 75, 50);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+h2 {
+    text-align: right;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+}
+
+.book-card {
+    display: inline-block;
+    width: 30%;
+    box-sizing: border-box;
+    border: 3px dashed brown;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+    background-color: white;
+    vertical-align: top;
+}
+
+.book-card b {
+    color: hsl(25, 70%, 35%);
+}
+
+.contact-list {
+    list-style-type: square;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 0.8em 1.5em;
+    border: 2px solid brown;
+    border-radius: 8px;
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: white;
+    color: brown;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+}
